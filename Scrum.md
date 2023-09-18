@@ -1,18 +1,6 @@
-Ketterän ohjelmistokehityksen menetelmistä käytetään Scrumia. Ryhmän jäsenet päättävät yhteisesti Scrum-kokouksen ajankohdan Slack-ryhmässä ja kokous pidetään etämuotoisena Zoomissa. Scrumissa ryhmän jäsenet tuovat esille aikaansaannoksiaan ja ongelmakohtiaan sekä keskustelevat projektin etenemisestä, mahdollisista suuntaviivojen muutoksista ja Issues-tehtävien jakamisesta. Scrum-kokouksissa päätetään, kuka on milläkin Sprint-kierroksella Scrum Master.
+Ketterän ohjelmistokehityksen menetelmistä käytetään Scrumia. Ryhmän jäsenet päättävät yhteisesti Scrum-kokouksen ajankohdan Slack-kanavalla ja kokous pidetään etämuotoisena Zoomissa. Scrumissa ryhmän jäsenet tuovat esille omaa etenemistään,  aikaansaannoksiaan ja kohtaamiaan ongelmakohtia. Vakituisia ajankohtia Scrum-kokouksia ei ole vielä päätetty.
 
- **Sprint-sykli**
-
-Sprintin Pituus: 2 viikkoa
-
-Sprintin Tavoite: Jokainen sprintti pyrkii edistämään projektia.
-
-Sprintin Vaiheet:
-
-	1.	Sprintin Suunnittelu: Scrum-tiimi ja Product Owner suunnittelevat sprintin tavoitteet ja valitsevat työtehtävät Product Backlogin perusteella.
-	2.	Sprintin Toteutus: Tiimi työskentelee valittujen tehtävien parissa koko sprintin ajan.
-	3.	Sprintin Katselmus: Sprintin lopussa pidetään katselmus, jossa esitellään saavutetut tulokset ja annetaan palautetta.
-	4.	Retro: Tiimi arvioi sprintin kulun ja tunnistaa parannusmahdollisuudet seuraavaa sprinttiä varten. Pidetään todennäkoisesti sprinttikatselmuksen yhteydessä.
-
+Projektin edistymsistä arvioidaan ja analysoidaan  lähemmin kahden viikon jaksoissa, joita kutsutaan Sprint-sykleiksi. Jokaiselle syklille valitaan ryhmän jäsenistä Scrum Master, joka välittää tietoa projektin etenemisestä opettajalle Scrum of Scrums -kokouksessa. Sprint alkaa suunnittelulla, jossa sovitaan Product Ownerin ja Scrum-tiimin kanssa syklin tavoitteet ja työtehtävät jaetaan tiimiläisten kesken. Sprint-syklin ajan tiimiläiset työskentelevät valittujen tehtävien parissa ja pitävät Scrum-kokouksia edistymisestään. Syklin päätteeksi pidetään katselmus ja retro, joissa esitellään kahden viikon tulokset, annetaan palautetta ja pohditaan mikä toimi ja mikä ei toiminut syklin aikana. 
 
 Backlog
 
