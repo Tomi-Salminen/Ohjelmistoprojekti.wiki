@@ -1,0 +1,1 @@
+Ketterän ohjelmistokehityksen menetelmistä käytössä on Scrum. 
