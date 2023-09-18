@@ -4,6 +4,6 @@ Ketterän ohjelmistokehityksen menetelmistä käytetään Scrumia. Ryhmän jäse
 ## Sprint-syklit
 Projektin edistymsistä arvioidaan ja analysoidaan  lähemmin kahden viikon jaksoissa, joita kutsutaan Sprint-sykleiksi. Jokaiselle syklille valitaan ryhmän jäsenistä Scrum Master, joka välittää tietoa projektin etenemisestä opettajalle Scrum of Scrums -kokouksessa. Sprint alkaa suunnittelulla, jossa sovitaan Product Ownerin ja Scrum-tiimin kanssa syklin tavoitteet ja työtehtävät jaetaan tiimiläisten kesken. Sprint-syklin ajan tiimiläiset työskentelevät valittujen tehtävien parissa ja pitävät Scrum-kokouksia edistymisestään. Syklin päätteeksi pidetään katselmus ja retro. Katselmuksessa esitellään kahden viikon tulokset ja annetaan palautetta. Retrossa pohditaan mikä toimi ja mikä ei toiminut syklin aikana ja miten toimintaa voidaan kehittää paremmaksi.
 
-Backlog
+[Backlog](https://github.com/Tomi-Salminen/Ohjelmistoprojekti/issues)
 
 Sprint 1
