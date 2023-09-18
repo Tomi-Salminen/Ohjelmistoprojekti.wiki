@@ -1,10 +1,53 @@
 # Projektin kuvaus
 
+Projektissa tavoitteena tuottaa web-palvelu. Tiimi koostuu tietotekniikan sekä liiketalouden opiskelijoista.
+
+## Ways of working - Työskentelytavat
+
+**Ketterä menetelmä**
+
+Projektimme noudattaa Scrum-menetelmää, joka mahdollistaa jatkuvan parantamisen ja tehokkaan tiimityön.
+
+ **Tehtävien Hallinta**
+
+Versionhallinta: Tiimiläiset sitoutuvat tekemään aina ensin pull requestin, jotta joku toinen tiimistä voi arvioida koodin. Main branchiin ei laiteta koodia suoraan. 
+
+Definition of Done (DoD): Tehtäville määritellään “Valmistumisen kriteerit” ennen niiden aloittamista. Tehtävien on täytettävä nämä kriteerit ennen kuin ne katsotaan valmiiksi.
+
+ **Roolit ja Vastuut**
+
+	•	Product Owner: Koostuu liiketalouden opiskelijoista. Määrittelee projektin tavoitteet ja prioriteetit. Työskentelee tiimin kanssa ja tekee päätöksiä.
+	•	Scrum Master: Kiertävä vastuu tiimiläisillä. Osallistuu scrum of scrums -kokouksiin. Varmistaa, että Scrum-prosessia noudatetaan ja auttaa tiimiä.
+	•	Scrum-tiimi: Tiimi koostuu kehittäjistä eli tietotekniikan opiskelijoista, jotka ovat vastuussa tehtävien toteuttamisesta.
+
+ **Kommunikaatio**
+
+	•	Päivittäiset katselmukset: Kokouksia scrum-tiimin kanssa ei pidetä päivittäin, mutta pyritään pitämään 2-3 kertaa viikossa. Tiimin jäsenet kertovat tehtäviensä edistyksen ja jakavat mahdolliset ongelmat.
+
+	•	Tiimiläiset kommunikoi avoimesti ongelmista sekä epäselvyyksistä myös kokousten ulkopuolella.
+
+	•	Sprinttikatselmukset ja retrot
 
 
-## Ways of working
+ **Työkalut**
+
+	•	Repositoriona ja projektin dokumentaatioalustana toimii GitHub.
+	•	Käytämme GitHubin Issues-alustaa tehtävien hallintaan ja raportointiin.
+	•	Kommunikaatio tapahtuu Slackin avulla ja kokoukset Zoomissa.
 
 
 
 ## Definition of done
 
+Valmistumisen kriteerit (DoD) ovat ehdot, jotka on täytettävä ennen kuin tehtävä tai käyttötarina voidaan katsoa valmiiksi ja siirtää seuraavaan vaiheeseen. DoD auttaa varmistamaan työn laadun ja hyväksyttävyyden.
+
+ **Yleiset Valmistumisen Kriteerit**
+
+	1.	Koodi: Koodin on oltava kirjoitettu toimivaksi ja tarkistettu riittävän tarkasti.
+	2.	Testaus: Kaikki yksikkötestit, integraatiotestit ja hyväksymistestit on suoritettava onnistuneesti ilman kriittisiä virheitä.
+	3.	Dokumentointi: Kaikki tarvittava dokumentointi, mukaan lukien käyttöohjeet, koodin kommentointi ja tekninen dokumentaatio, on oltava riittävää ja ajan tasalla.
+
+
+ **Hyväksyntä ja Tarkastus**
+
+Valmistumisen kriteerien täyttymistä tarkkailee tiimin jäsen, joka vastaa kyseisestä työstä. Kun DoD-kriteerit täyttyvät, työ voidaan merkitä valmiiksi ja siirtää seuraavaan vaiheeseen. 
