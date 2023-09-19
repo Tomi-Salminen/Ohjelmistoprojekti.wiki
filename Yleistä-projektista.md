@@ -24,7 +24,7 @@ Definition of Done (DoD): Tehtäville määritellään “Valmistumisen kriteeri
 
 	•	Päivittäiset katselmukset: Kokouksia scrum-tiimin kanssa ei pidetä päivittäin, mutta pyritään pitämään 2-3 kertaa viikossa. Tiimin jäsenet kertovat tehtäviensä edistyksen ja jakavat mahdolliset ongelmat.
 
-	•	Tiimiläiset kommunikoi avoimesti ongelmista sekä epäselvyyksistä myös kokousten ulkopuolella.
+	•	Tiimiläiset kommunikoivat avoimesti ongelmista sekä epäselvyyksistä myös kokousten ulkopuolella.
 
 	•	Sprinttikatselmukset ja retrot
 
