@@ -3,8 +3,8 @@ Testaus strategiana on tehdä testauksesta mahdollisimman automaattista. Testit 
 
 ## Työkalut
 ### Frontend
-Yksikkö testit: Vitest?  
-Käyttöliittymä testit: Cypress?  
+Yksikkötestit: Vitest?  
+Käyttöliittymän testit: Cypress?  
 
 ### Backend
-Yksikkö testit: Jest?
+Yksikkötestit: Jest?
