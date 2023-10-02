@@ -1,5 +1,8 @@
 # Vaatimusmäärittely
 
+## Yleistä tietoa projektista
+Ohjelmistoprojektina on toteuttaa nettisivut ryhmälle liiketalouden opiskelijoita, jotka ovat suunnitelleet toimistotiloihin viherkasveja myyvän ja kasveille huoltavaa ylläpitopalvelua tarjoavan yrityksen. Nettisivuilla tulisi olla mahdollista tarkastella yrityksen tietoja, sen tuotevalikoimaa ja varata tapaamisaika yrityksen kanssa.
+
 ## Tekniset vaatimukset
 Projektissa käytetään PERN stackiä.
 
