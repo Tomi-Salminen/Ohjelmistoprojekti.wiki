@@ -1,20 +1,20 @@
 # Projektin kuvaus
 
-Projektissa tavoitteena tuottaa web-palvelu. Tiimi koostuu tietotekniikan sekä liiketalouden opiskelijoista.
+Projektissa on tavoitteena tuottaa web-palvelu. Tiimi koostuu tietotekniikan sekä liiketalouden opiskelijoista.
 
-## Ways of working - Työskentelytavat
+## Ways of Working - Työskentelytavat
 
 **Ketterä menetelmä**
 
 Projektimme noudattaa Scrum-menetelmää, joka mahdollistaa jatkuvan parantamisen ja tehokkaan tiimityön.
 
- **Tehtävien Hallinta**
+ **Tehtävien hallinta**
 
 Versionhallinta: Tiimiläiset sitoutuvat tekemään aina ensin pull requestin, jotta joku toinen tiimistä voi arvioida koodin. Main branchiin ei laiteta koodia suoraan. 
 
 Definition of Done (DoD): Tehtäville määritellään “Valmistumisen kriteerit” ennen niiden aloittamista. Tehtävien on täytettävä nämä kriteerit ennen kuin ne katsotaan valmiiksi.
 
- **Roolit ja Vastuut**
+ **Roolit ja vastuut**
 
 	•	Product Owner: Koostuu liiketalouden opiskelijoista. Määrittelee projektin tavoitteet ja prioriteetit. Työskentelee tiimin kanssa ja tekee päätöksiä.
 	•	Scrum Master: Kiertävä vastuu tiimiläisillä. Osallistuu scrum of scrums -kokouksiin. Varmistaa, että Scrum-prosessia noudatetaan ja auttaa tiimiä.
@@ -37,17 +37,17 @@ Definition of Done (DoD): Tehtäville määritellään “Valmistumisen kriteeri
 
 
 
-## Definition of done
+## Definition of Done
 
 Valmistumisen kriteerit (DoD) ovat ehdot, jotka on täytettävä ennen kuin tehtävä tai käyttötarina voidaan katsoa valmiiksi ja siirtää seuraavaan vaiheeseen. DoD auttaa varmistamaan työn laadun ja hyväksyttävyyden.
 
- **Yleiset Valmistumisen Kriteerit**
+ **Yleiset valmistumisen kriteerit**
 
 	1.	Koodi: Koodin on oltava kirjoitettu toimivaksi ja tarkistettu riittävän tarkasti.
 	2.	Testaus: Kaikki yksikkötestit, integraatiotestit ja hyväksymistestit on suoritettava onnistuneesti ilman kriittisiä virheitä.
 	3.	Dokumentointi: Kaikki tarvittava dokumentointi, mukaan lukien käyttöohjeet, koodin kommentointi ja tekninen dokumentaatio, on oltava riittävää ja ajan tasalla.
 
 
- **Hyväksyntä ja Tarkastus**
+ **Hyväksyntä ja tarkastus**
 
 Valmistumisen kriteerien täyttymistä tarkkailee tiimin jäsen, joka vastaa kyseisestä työstä. Kun DoD-kriteerit täyttyvät, työ voidaan merkitä valmiiksi ja siirtää seuraavaan vaiheeseen. 
