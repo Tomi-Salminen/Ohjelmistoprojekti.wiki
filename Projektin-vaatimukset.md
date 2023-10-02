@@ -45,6 +45,6 @@ Issues-linkki
 * GDPR 
 * Organisaatio
 
-## Käyttöliittymä
+## Käyttöliittymät
 * APIt 
 * Muut projektiin yhdistetyt sovellukset
