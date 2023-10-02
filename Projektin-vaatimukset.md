@@ -21,4 +21,5 @@ PostgreSQL
 
 ## Funktionaaliset vaatimukset
 
-* Käyttäjätarinat
+### Ominaisuus 1 / Käyttäjätarina 1
+Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta
