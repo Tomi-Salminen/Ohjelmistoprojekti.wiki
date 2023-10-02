@@ -7,5 +7,7 @@ Projektin edistymistä arvioidaan ja analysoidaan lähemmin kahden viikon jaksoi
 [Backlog](https://github.com/users/Tomi-Salminen/projects/1)
 
 [Sprint 1](https://github.com/Tomi-Salminen/Ohjelmistoprojekti/wiki/Sprint-1)
+
 [Sprint 2](https://github.com/Tomi-Salminen/Ohjelmistoprojekti/wiki/Sprint-2)
+
 [Sprint 3](https://github.com/Tomi-Salminen/Ohjelmistoprojekti/wiki/Sprint-3)
