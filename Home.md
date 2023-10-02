@@ -1,1 +1,1 @@
-Welcome to the Ohjelmistoprojekti wiki!
+Projektin nimi on kurssin mukaisesti Ohjelmistoprojekti. Projektina on nettisivut asiakkaan yritykselle. Etäilijät-ryhmässä on mukana Ilari Ijäs, Eero Kokkonen, Tomi Salminen ja Marika Verger.
