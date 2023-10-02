@@ -2,4 +2,4 @@
 
 ## Scrum-tapaaminen 2.10. klo 12-13
 
-Kävimme keskustelua liiketalouden opiskelijoiden laatimasta vaatimusmäärittelystä. Edellisen kokouksen jälkeen pystytettiin GitHub-projektin Projects-välilehdelle taulu, johon saa Issues-tiketit lisättyä. Tehtiin työnjakoa ryhmäläisten kesken.
+Kävimme keskustelua liiketalouden opiskelijoiden laatimasta vaatimusmäärittelystä.  GitHub-projektin Projects-välilehdelle pystyettiin taulu, johon saa Issues-tiketit lisättyä. Ryhmäläisten kesken tehtiin työnjakoa projektin etenemisestä.
