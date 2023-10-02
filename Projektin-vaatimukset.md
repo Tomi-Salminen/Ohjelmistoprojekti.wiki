@@ -22,4 +22,6 @@ PostgreSQL
 ## Funktionaaliset vaatimukset
 
 ### Ominaisuus 1 / Käyttäjätarina 1
-Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta
+Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta. Ominaisuuden kokoluokka on L. Hyväksyntätestaus 
+
+Issues-linkki
