@@ -22,6 +22,14 @@ PostgreSQL
 ## Funktionaaliset vaatimukset
 
 ### Ominaisuus 1 / Käyttäjätarina 1
-Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta. Ominaisuuden kokoluokka on L. Hyväksyntätestaus 
+Käyttäjä haluaa selata nettisivuja. Ominaisuuden kokoluokka on XL. Ominaisuus sisältää kaiken sivuston toiminnallisuuden nappien painamisesta ja toimivan sivuston hakemisessa
+Issues-linkki
+
+### Ominaisuus 2 / Käyttäjätarina 2
+Käyttäjä haluaa kirjautua sisään. Käyttäjän sisäänkirjautuminen toteutetaan Google-autentikoinnin kautta, jolloin erillistä näkymää tilin luomiseen ei tarvita. Sisäänkirjautuneelle käyttäjälle paljastuu uusia näkymiä sivustolle, kuten mahdollisuus tehdä ajanvaraus, tilaus ja myöhemmin tarkastella tehtyä tilausta. 
+Issues-linkki
+
+### Ominaisuus 3 / Käyttäjätarina 3
+Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta. Käyttäjä painaa nettisivuilla olevaa BOOK-nappia, joka vie käyttäjän erilliseen näkymään. Mikäli käyttäjä ei ole sisäänkirjautunut, sivusto kehottaa käyttäjää tekemään niin. Sisäänkirjautuneelle käyttäjälle avautuu näkymä tarjolla olevista pakettipalveluista, joista hän voi valita tarpeelleen sopivimman sekä valikoima päivämääristä.
 
 Issues-linkki
