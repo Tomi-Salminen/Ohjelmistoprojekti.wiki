@@ -1,1 +1,1 @@
-Projektin nimi on kurssin mukaisesti Ohjelmistoprojekti. Projektina on tehdä nettisivut asiakkaan yritykselle. Etäilijät-ryhmässä on mukana Ilari Ijäs, Eero Kokkonen, Tomi Salminen ja Marika Verger.
+Projekti on nimetty kurssin mukaisesti Ohjelmistoprojektiksi, jonka aiheena on tehdä nettisivut asiakkaan yritykselle. Etäilijät-ryhmässä on mukana Ilari Ijäs, Eero Kokkonen, Tomi Salminen ja Marika Verger.
