@@ -35,7 +35,7 @@ Issues-linkki
 
 ### Ominaisuus 3 / Käyttäjätarina 3: Ajanvaraus
 Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta. Käyttäjä painaa nettisivuilla olevaa BOOK-nappia, joka vie käyttäjän erilliseen näkymään. Mikäli käyttäjä ei ole sisäänkirjautunut, sivusto kehottaa käyttäjää tekemään niin. Sisäänkirjautuneelle käyttäjälle avautuu näkymä tarjolla olevista palvelupaketeista, joista voi valita sopivimman sekä valikoima päivämääristä. Tilauksen lähettämisen jälkeen käyttäjälle tulee varmistus onnistuneesta lähetyksestä ja hänen on mahdollista tarkastella lähetyksensä tietoja oman profiilin sivulla.
-Ominaisuuden kokoluokka L.
+Ominaisuuden kokoluokka on L.
 
 Issues-linkki
 
