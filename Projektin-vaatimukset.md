@@ -38,3 +38,9 @@ Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta. Käyttäjä painaa 
 Ominaisuuden kokoluokka L.
 
 Issues-linkki
+
+## Ei-toiminnalliset vaatimukset
+* Lait
+* Turvallisuus
+* GDPR 
+* Organisaatio
