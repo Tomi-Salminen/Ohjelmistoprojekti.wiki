@@ -22,16 +22,19 @@ PostgreSQL
 ## Funktionaaliset vaatimukset
 
 ### Ominaisuus 1 / Käyttäjätarina 1: Sivuston selailu
-Käyttäjä haluaa selata nettisivuja. Ominaisuus sisältää sivuston toiminnallisuuden nappien painamisesta ja toimivan sivuston hakemisessa
+Käyttäjä haluaa selata nettisivuja. Ominaisuus sisältää sivuston ulkoasun näyttämisen lisäksi toiminnallisuudet kuten nappien painallukset ja navigoinnin oikeille sivuille. Jokainen sivustolla klikattava ominaisuus toimii halutulla tavalla johdattaen käyttäjän haluttuun näkymään.
+Ominaisuuden kokoluokka on XL.
 
-Ominaisuuden kokoluokka on XL. 
 Issues-linkki
 
 ### Ominaisuus 2 / Käyttäjätarina 2: Sisäänkirjautuminen
-Käyttäjä haluaa kirjautua sisään. Käyttäjän sisäänkirjautuminen toteutetaan Google-autentikoinnin kautta, jolloin erillistä näkymää tilin luomiseen ei tarvita. Sisäänkirjautuneelle käyttäjälle paljastuu uusia näkymiä sivustolle, kuten mahdollisuus tehdä ajanvaraus, tilaus ja myöhemmin tarkastella tehtyä tilausta. 
+Käyttäjä haluaa kirjautua sisään. Käyttäjän sisäänkirjautuminen toteutetaan Google-autentikoinnin kautta, jolloin erillistä näkymää tilin luomiseen ei tarvita. Sisäänkirjautuneelle käyttäjälle paljastuu uusia näkymiä ja toimintoja, kuten mahdollisuus tehdä ajanvaraus ja tarkastella tehtyä tilausta. Jos käyttäjä kirjautuu ulos, näkymä palautuu Ominaisuuden 1 mukaiseksi.
+Ominaisuuden kokoluokka on L.
+
 Issues-linkki
 
 ### Ominaisuus 3 / Käyttäjätarina 3: Ajanvaraus
-Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta. Käyttäjä painaa nettisivuilla olevaa BOOK-nappia, joka vie käyttäjän erilliseen näkymään. Mikäli käyttäjä ei ole sisäänkirjautunut, sivusto kehottaa käyttäjää tekemään niin. Sisäänkirjautuneelle käyttäjälle avautuu näkymä tarjolla olevista pakettipalveluista, joista hän voi valita tarpeelleen sopivimman sekä valikoima päivämääristä.
+Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta. Käyttäjä painaa nettisivuilla olevaa BOOK-nappia, joka vie käyttäjän erilliseen näkymään. Mikäli käyttäjä ei ole sisäänkirjautunut, sivusto kehottaa käyttäjää tekemään niin. Sisäänkirjautuneelle käyttäjälle avautuu näkymä tarjolla olevista palvelupaketeista, joista voi valita sopivimman sekä valikoima päivämääristä. Tilauksen lähettämisen jälkeen käyttäjälle tulee varmistus onnistuneesta lähetyksestä ja hänen on mahdollista tarkastella lähetyksensä tietoja oman profiilin sivulla.
+Ominaisuuden kokoluokka L.
 
 Issues-linkki
