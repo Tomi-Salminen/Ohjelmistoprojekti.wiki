@@ -39,7 +39,7 @@ Ominaisuuden kokoluokka on L.
 
 Issues-linkki
 
-## Ominaisuus / Käyttäjätarina 4: Oman tilauksen tarkastaminen
+### Ominaisuus / Käyttäjätarina 4: Oman tilauksen tarkastaminen
 Käyttäjä haluaa tarkistaa juuri tekemänsä tilauksen yksityiskohdat. Käyttäjä menee Oma profiili -näkymän Omat tilaukset -kohtaan, josta näkyy käyttäjän valitsemat kasvit, palvelupaketti ja aika. 
 Ominaisuuden kokoluokka on M.
 
