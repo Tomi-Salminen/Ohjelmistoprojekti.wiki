@@ -34,8 +34,14 @@ Ominaisuuden kokoluokka on L.
 Issues-linkki
 
 ### Ominaisuus / Käyttäjätarina 3: Ajanvaraus
-Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta. Käyttäjä painaa nettisivuilla olevaa BOOK-nappia, joka vie käyttäjän erilliseen näkymään. Mikäli käyttäjä ei ole sisäänkirjautunut, sivusto kehottaa käyttäjää tekemään niin. Sisäänkirjautuneelle käyttäjälle avautuu näkymä tarjolla olevista palvelupaketeista, joista voi valita sopivimman sekä valikoima päivämääristä. Tilauksen lähettämisen jälkeen käyttäjälle tulee varmistus onnistuneesta lähetyksestä ja hänen on mahdollista tarkastella lähetyksensä tietoja oman profiilin sivulla.
+Käyttäjä haluaa tehdä ajanvarauksen nettisivujen kautta. Käyttäjä painaa nettisivuilla olevaa BOOK-nappia, joka vie käyttäjän erilliseen näkymään. Mikäli käyttäjä ei ole sisäänkirjautunut, sivusto kehottaa käyttäjää tekemään niin. Sisäänkirjautuneelle käyttäjälle avautuu näkymä tarjolla olevista kasveista ja palvelupaketeista sekä valikoima päivämääristä. Tilauksen lähettämisen jälkeen käyttäjälle tulee varmistus onnistuneesta lähetyksestä ja hänen on mahdollista tarkastella lähetyksensä tietoja oman profiilin sivulla.
 Ominaisuuden kokoluokka on L.
+
+Issues-linkki
+
+## Ominaisuus / Käyttäjätarina 4: Oman tilauksen tarkastaminen
+Käyttäjä haluaa tarkistaa juuri tekemänsä tilauksen yksityiskohdat. Käyttäjä menee Oma profiili -näkymän Omat tilaukset -kohtaan, josta näkyy käyttäjän valitsemat kasvit, palvelupaketti ja aika. 
+Ominaisuuden kokoluokka on M.
 
 Issues-linkki
 
