@@ -8,4 +8,4 @@ SCRUM MASTER: Eero Kokkonen
 
 ## Scrum-tapaaminen 9.10. klo 11-11.50
 
-Keskustelimme viikolla pidettävästä väliesityksestä ja sen sisällöstä. Mainitsemisen arvoiset asiat kiteytettiin seitsemän dian powerpoint-esitykseen, jota seuraa demoesitys. 
+Keskustelimme viikolla pidettävästä väliesityksestä ja sen sisällöstä. Merkittävimmät ja mainitsemisen arvoiset asiat kiteytettiin seitsemän dian powerpoint-esitykseen, jota seuraa ohjelmiston toimintoja ja rakennetta esittävä demo. Esityksen sisältö jaettiin ryhmäläisten kesken. Ohjelmistoprojektin ensimmäinen pull request tehtiin ja projektin taulua päivitettiin ajankohtaisemmaksi. 
