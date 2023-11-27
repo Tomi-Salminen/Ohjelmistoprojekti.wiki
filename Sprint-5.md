@@ -1,6 +1,6 @@
 # Sprint 5 (viikot 44-45)
 ## Scrum-tapaaminen 6.11. klo 11
-Kertasimme mitä kukakin ryhmäläinen oli tehnyt viimeisimmän viikon aikana. Toiminnallisuuksista sisäänkirjautuminen saatiin toimimaan. 
+Kertasimme mitä kukakin ryhmäläinen oli tehnyt viimeisimmän viikon aikana. 
 
 SCRUM MASTER: ???
 
