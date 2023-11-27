@@ -1,7 +1,7 @@
 # Sprint 6 (viikot 46-47)
 
 ## Scrum-tapaaminen 20.11. klo 11
-Jokainen rhymäläinen lisää selittävät kommentoinnit niihin kooditiedostoihin, joiden parissa on työskennellyt.
+Kävimme yhteisesti läpi kurssin Moodle-sivulta löytyvät arviointidokumentit ohjelmistoprojektiin, itsearviointiin ja ryhmäläisten arviointiin liittyen. Vertailimme ohjelmistoprojektin nykyistä tilaa arviointidokumenttien kriteereihin, joiden pohjalta määritimme seuraavat työtehtävät. Päätimme, että jokainen ryhmäläinen lisää selittävät kommentoinnit niihin kooditiedostoihin, joiden parissa on työskennellyt. 
 
 SCRUM MASTER: ???
 
