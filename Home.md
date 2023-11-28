@@ -6,11 +6,13 @@ Projekti on nimetty kurssin mukaisesti Ohjelmistoprojektiksi. Tavoitteena projek
 
 * Definition of done
 
+* Design
+
 * Projektin vaatimukset
 
 * Scrum
 
-* Design
+* Sprints
 
 * Testaus
 
