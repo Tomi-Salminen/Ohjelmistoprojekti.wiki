@@ -35,6 +35,8 @@ Käyttäjä haluaa tarkistaa juuri tekemänsä tilauksen yksityiskohdat. Käytt�
 ## Ei-toiminnalliset vaatimukset
 * Lait
 * Turvallisuus
+Käyttäjän syöttämät tiedot eli käyttäjänimi, sähköpostiosoite ja salasana suojataan bcryptin, UUID:n ja Json Web Tokenin avulla. 
+
 * GDPR 
 * Organisaatio
 
