@@ -12,3 +12,10 @@ Projektin edistymistä arvioidaan ja analysoidaan lähemmin kahden viikon jaksoi
 [Sprint 2](https://github.com/Tomi-Salminen/Ohjelmistoprojekti/wiki/Sprint-2)
 
 [Sprint 3](https://github.com/Tomi-Salminen/Ohjelmistoprojekti/wiki/Sprint-3)
+
+[Sprint 4](https://github.com/Tomi-Salminen/Ohjelmistoprojekti/wiki/Sprint-4)
+
+[Sprint 5](https://github.com/Tomi-Salminen/Ohjelmistoprojekti/wiki/Sprint-5)
+
+[Sprint 6](https://github.com/Tomi-Salminen/Ohjelmistoprojekti/wiki/Sprint-6)
+
